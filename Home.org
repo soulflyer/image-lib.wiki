@@ -1,4 +1,4 @@
 * Welcome to the image-lib wiki!
 
 Testing testing testing
-[[https://github.com/soulflyer/image-lib/wiki/another-page][link to another page]]
+[[another-page][link to another page]]
